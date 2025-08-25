@@ -1,0 +1,9 @@
+{
+    "version": 4,
+    "vendor": {
+        "conan": {}
+    },
+    "include": [
+        "build-rpi/build/Release/generators/CMakePresets.json"
+    ]
+}

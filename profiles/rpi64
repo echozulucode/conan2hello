@@ -1,0 +1,13 @@
+# Host profile: RPi4B 64-bit (aarch64)
+[settings]
+os=Linux
+arch=armv8
+compiler=gcc
+compiler.version=11
+compiler.libcxx=libstdc++11
+build_type=Release
+
+[conf]
+# Tell Conan which cross-compiler executables to use
+tools.build:compiler_executables={"c": "aarch64-linux-gnu-gcc", "cpp": "aarch64-linux-gnu-g++"}
+tools.cmake.cmaketoolchain:generator=Ninja
